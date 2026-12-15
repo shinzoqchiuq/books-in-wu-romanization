@@ -44,6 +44,7 @@ BOOKS = [
     {"id": "ming-su-kyi-liah-1895", "title": "民數記略"},
     {"id": "iah-shü-üô-kyi-1899", "title": "約書亞記"},
     {"id": "z-s-kyi-1900", "title": "士師記"},
+    {"id": "sing-s-1857", "title": "聖詩"},
 ]
 
 RUBY_RE = re.compile(r"<rb>(.*?)</rb><rt>(.*?)</rt>", re.S)
