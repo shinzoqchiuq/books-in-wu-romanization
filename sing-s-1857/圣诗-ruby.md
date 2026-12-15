@@ -115,7 +115,7 @@
 
 <ruby><rb>无所不知</rb><rt>Vu-sô-peh-cü</rt></ruby>，<ruby><rb>威仪</rb><rt>w̆e-nyi</rt><rb>顶</rb><rt>ting</rt><rb>大</rb><rt>do</rt></ruby>，
 
-<ruby><rb>罪人</rb><rt>Ze-nying</rt><rb>躲避</rb><rt>to-bi</rt></ruby>，<ruby><rb>呒采</rb><rt>m̌-tsʽæ</rt><rb>好</rb><rt>hao</rt><rb>躲</rb><rt>to</rt></ruby>，
+<ruby><rb>罪人</rb><rt>Ze-nying</rt><rb>躲避</rb><rt>to-bi</rt></ruby>，<ruby><rb>呒采</rb><rt>m̆-tsʽæ</rt><rb>好</rb><rt>hao</rt><rb>躲</rb><rt>to</rt></ruby>，
 
 <ruby><rb>若</rb><rt>Ziah</rt><rb>飞上</rb><rt>fi-zông</rt><rb>天</rb><rt>Tʽin</rt></ruby>，<ruby><rb>若</rb><rt>ziah</rt><rb>落</rb><rt>lôh</rt><rb>地狱</rb><rt>di-nyüoh</rt></ruby>，
 
