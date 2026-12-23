@@ -412,7 +412,7 @@
 
 <sup>\[1\] *Di-ting* *nying-ts*, *kôh-nying* *do-cʽih* *liang-din* *nying-ts*. 地丁银子，各人驮出两钿银子。（原注）</sup>
 
-<sup>\[2\] *Keh-kwʽe* *nying-ts*, *yiu* *s-din* *djong*. 该块银子有四钿重。（原注）</sup>
+<sup>\[2\] *Keh-kwʽe* *nying-ts*, *yiu* *s-din* *djong*. 箇块银子有四钿重。（原注）</sup>
 
 ---
 
@@ -502,7 +502,7 @@
 
 <sup>\[1\] Kæ-sah *ziu-z* *Lo-mô* *wông-ti-go* *koh-ʽao*. <u>该撒</u>就是<u>罗马</u>皇帝个国号。（原注）</sup>
 
-<sup>\[2\] *Keh-kwʽe* *fæn-ping* *dzih* *ih-din* *nying-ts* *go*: *kʽen*. Mt. 20. 该块番饼值一钿银子个。看 Mt. 20. 2（原注）</sup>
+<sup>\[2\] *Keh-kwʽe* *fæn-ping* *dzih* *ih-din* *nying-ts* *go*: *kʽen*. Mt. 20. 箇块番饼值一钿银子个。看 Mt. 20. 2（原注）</sup>
 
 <sup>\[3\] *Peng-veng* *wô* z-ngæn. 本文话字眼。（原注）</sup>
 

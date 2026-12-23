@@ -412,7 +412,7 @@
 
 <sup>\[1\] *Di-ting* *nying-ts*, *kôh-nying* *do-cʽih* *liang-din* *nying-ts*. 地丁銀子，各人馱出兩鈿銀子。（原註）</sup>
 
-<sup>\[2\] *Keh-kwʽe* *nying-ts*, *yiu* *s-din* *djong*. 該塊銀子有四鈿重。（原註）</sup>
+<sup>\[2\] *Keh-kwʽe* *nying-ts*, *yiu* *s-din* *djong*. 箇塊銀子有四鈿重。（原註）</sup>
 
 ---
 
@@ -502,7 +502,7 @@
 
 <sup>\[1\] Kæ-sah *ziu-z* *Lo-mô* *wông-ti-go* *koh-ʽao*. <u>該撒</u>就是<u>羅馬</u>皇帝個國號。（原註）</sup>
 
-<sup>\[2\] *Keh-kwʽe* *fæn-ping* *dzih* *ih-din* *nying-ts* *go*: *kʽen*. Mt. 20. 該塊番餅值一鈿銀子個。看 Mt. 20. 2（原註）</sup>
+<sup>\[2\] *Keh-kwʽe* *fæn-ping* *dzih* *ih-din* *nying-ts* *go*: *kʽen*. Mt. 20. 箇塊番餅值一鈿銀子個。看 Mt. 20. 2（原註）</sup>
 
 <sup>\[3\] *Peng-veng* *wô* z-ngæn. 本文話字眼。（原註）</sup>
 
